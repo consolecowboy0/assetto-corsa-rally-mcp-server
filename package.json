@@ -1,0 +1,36 @@
+{
+  "name": "assetto-corsa-rally-mcp-server",
+  "version": "1.0.0",
+  "description": "mcp server that provides telemetry from assetto corsa rally, a new game just recently available on steam",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "assetto-corsa-rally-mcp-server": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node build/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "assetto-corsa",
+    "rally",
+    "telemetry",
+    "racing",
+    "sim-racing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
